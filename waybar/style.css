@@ -38,7 +38,8 @@ window#waybar.empty #window {
 
 #workspaces {
     transition: all 150ms ease-in-out;
-    background: alpha(#1c263a, 0.5);
+    background: alpha(#1c263a, 0.5)
+    border: 3px solid alpha(#404d5b, 0.8)
     padding: 2px 8px;
     margin: 3.5 2px;
 }
@@ -107,6 +108,7 @@ window#waybar.empty #window {
 }
 
 #custom-expand-icon {
+  border: 3px solid alpha(#404d5b, 0.8)
   background: alpha(#1c263a, 0.5);
   padding: 2px 8px;
   margin: 3.5 3.5px;
@@ -115,6 +117,7 @@ window#waybar.empty #window {
 #custom-lock,
 #clock,
 #mpris {
+    border: 3px solid alpha(#404d5b, 0.8)
     font-weight: 800;
     background:alpha(#1c263a, 0.5);
     border-radius: 0px;
@@ -124,6 +127,7 @@ window#waybar.empty #window {
 
 #window {
     font-weight: 800;
+    border: 3px solid alpha(#404d5b, 0.8)
     background:alpha(#1c263a, 0.5);
     border-radius: 0px;
     padding: 2px 8px;
@@ -135,6 +139,7 @@ window#waybar.empty #window {
 #ctl {
     font-weight: 800;
     background:alpha(#1c263a, 0.5);
+    border: 3px solid alpha(#404d5b, 0.8)
     border-radius: 0px;
     padding: 2px 8px;
     margin: 3.5 2px;
